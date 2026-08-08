@@ -16,8 +16,8 @@
   "devDependencies": {
     "@app/eslint-config": "workspace:*",
     "eslint": "^9.39.4",
-    "prettier": "^3.4.2",
-    "turbo": "^2.9.18"
+    "prettier": "^3.9.6",
+    "turbo": "^2.10.8"
   },
   "pnpm": {
     "onlyBuiltDependencies": [
